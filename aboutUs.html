@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Classic Trends</title>
+    <link rel="stylesheet" href="style.css"> <!-- Link to your main stylesheet -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Add specific styles for the about us page here or in your style.css */
+        .about-hero {
+            background: url('images/clothes.png') no-repeat center center/cover;
+            color: #fff;
+            text-align: center;
+            padding: 120px 20px;
+            position: relative;
+            margin-bottom: 50px;
+        }
+
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.45); /* Slightly darker overlay */
+        }
+
+        .about-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .about-hero h2 {
+            font-size: 4em;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .about-hero p {
+            font-size: 1.4em;
+            font-weight: 300;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-section {
+            padding: 50px 0;
+            background-color: #fcfcfc;
+        }
+
+        .about-section h3 {
+            font-size: 2.5em;
+            margin-bottom: 25px;
+            text-align: center;
+            color: #222;
+        }
+
+        .about-section p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        .about-content-grid {
+            display: grid;
+            grid-template-columns: 1fr; /* Default to single column */
+            gap: 50px;
+            margin-top: 40px;
+        }
+
+        .about-content-grid img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .about-text-block {
+            padding: 20px 0;
+            text-align: justify;
+        }
+
+        .about-text-block h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            color: #333;
+            text-align: center;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .value-card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            background-color: beige;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.7);
+        }
+        img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease-in-out; /* Add transition for smooth effect */
+        }
+
+        img:hover {
+            cursor: pointer;
+            transform: scale(1.05); /* Makes the image 5% larger on hover */
+        }
+
+        .value-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .value-card p {
+            font-size: 1em;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Responsive adjustments for about page */
+        @media (min-width: 768px) {
+            .about-content-grid {
+                grid-template-columns: 1fr 1fr; /* Two columns on larger screens */
+                align-items: center; /* Vertically align items in the grid */
+            }
+
+            .about-content-grid.reverse-order {
+                grid-template-areas: "text image"; /* Specific order for alternating layout */
+            }
+
+            .about-content-grid.reverse-order .about-text-block {
+                grid-area: text;
+            }
+
+            .about-content-grid.reverse-order img {
+                grid-area: image;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .about-hero {
+                padding: 80px 20px;
+            }
+            .about-hero h2 {
+                font-size: 3em;
+            }
+            .about-hero p {
+                font-size: 1.1em;
+            }
+            .about-section {
+                padding: 30px 0;
+            }
+            .about-section h3 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Include your header here for consistent navigation -->
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo"><a href="index.html">Classic Trends</a></h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html#new-arrivals">New Arrivals</a></li>
+                    <li><a href="index.html#shop-all">Shop All</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#" class="cart-icon">🛒 <span class="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="about-hero">
+        <div class="container">
+            <h2>Our Story</h2>
+            <p>Crafting timeless elegance and enduring quality since 1995.</p>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <h3>Who We Are</h3>
+            <p>Classic Trends began with a simple vision: to create apparel that transcends fleeting trends, offering comfort, durability, and sophisticated style. Founded by Amelia Sterling in a small atelier, our brand was built on the belief that true fashion is about self-expression and pieces that tell a story, growing richer with time.</p>
+
+            <div class="about-content-grid">
+                <div class="about-text-block">
+                    <h4>Our Heritage</h4>
+                    <p>From the initial sketches to the final stitch, every garment at Classic Trends is a testament to meticulous craftsmanship. We scour the globe for the finest natural fabrics – from organic cottons and luxurious silks to sustainably sourced wools. Our artisans, many of whom have been with us for decades, bring a wealth of experience and passion to every collection, ensuring each piece meets our rigorous standards of quality and design.</p>
+                    <p>What started as a modest dream has blossomed into a beloved brand, cherished by those who appreciate the subtle art of dressing well. We are proud to continue Amelia's legacy, blending traditional techniques with contemporary sensibilities.</p>
+                </div>
+                <img src="images/Craftmanship (1).png" alt="Craftsmanship image">
+            </div>
+
+            <div class="about-content-grid">
+                <img src="images/designing.png" alt="Fashion design process">
+                <div class="about-text-block">
+                    <h4>Our Philosophy</h4>
+                    <p>At Classic Trends, we believe in mindful consumption. We design pieces that are versatile, enduring, and beautiful, encouraging our customers to invest in a wardrobe that lasts rather than chasing fleeting trends. Our commitment extends beyond aesthetics; we are deeply dedicated to ethical practices, ensuring fair wages and safe working conditions for everyone involved in bringing our collections to life.</p>
+                    <p>We see fashion as an art form that empowers individuals to express their unique identity with confidence and grace. Our goal is to provide you with garments that not only look exquisite but also feel incredible, making every day an opportunity to celebrate your personal style.</p>
+                </div>
+            </div>
+
+            <h3>Our Values</h3>
+            <div class="values-grid">
+                <div class="value-card">
+                    <h4>Quality</h4>
+                    <p>Uncompromising dedication to superior materials and meticulous craftsmanship in every stitch.</p>
+                </div>
+                <div class="value-card">
+                    <h4>Timelessness</h4>
+                    <p>Creating designs that transcend trends, offering enduring elegance and versatility.</p>
+                </div>
+                <div class="value-card">
+                    <h4>Integrity</h4>
+                    <p>Commitment to ethical practices, transparency, and respect for our artisans and customers.</p>
+                </div>
+                <div class="value-card">
+                    <h4>Sustainability</h4>
+                    <p>Responsible sourcing and production, minimizing environmental impact for a better future.</p>
+                </div>
+                 <div class="value-card">
+                    <h4>Detailing</h4>
+                    <p>Our clothing is crafted with fine detailing that adds elegance and comfort to every piece.</p>
+                </div>
+                 <div class="value-card">
+                    <h4>Affordability</h4>
+                    <p>We keep our prices affordable so you can enjoy premium quality without stretching your budget.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include your footer here -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2023 Classic Trends. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script> <!-- Link to your main JavaScript file -->
+</body>
+</html>
